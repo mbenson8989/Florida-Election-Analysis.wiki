@@ -1,5 +1,7 @@
 # Florida 2022 vs 2026 Governor Race: ΔG Method
 
+> ### 📌 [NEW: Resources — the ten highest vote-flip county graphics and the Guarantee Clause graphic →](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Resources)
+
 **Version 1, built Nov 22 2026 9:44 AM CST. DRAFT, held for approval; not published.**
 
 > **2026 figures are certified (Nov 17, 2026).** The Florida Elections Canvassing Commission certified the Nov 3, 2026 general election on Nov 17, 2026. This label follows Morissa Benson's decision, based on the Florida Division of Elections' Election Watch site labeling the county returns "Official Election Results" and news reports of the Nov 17 certification. 2022 figures are DOS official results.
@@ -17,6 +19,7 @@ Method developed by Morissa Benson. It began with the **[Cedar County Audit](htt
 5. [Graphs](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Graphs): surplus-form fits, ΔG by county, slope chart, residual bars, over-ballot check
 6. [Florida County PDF Information](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Florida-County-PDF-Information): all 67 counties in one downloadable PDF (registration, votes and ballots, 2022 vs 2026)
 7. [Locked Florida Formula](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Locked-Florida-Formula): the surplus-form equation S = m × (D/100) + b for 2022 and 2026, a fill-in worksheet and a worked example
+8. [Resources](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Resources): shareable vote-flip county graphics and the Guarantee Clause graphic
 
 ## Statewide at a glance
 
