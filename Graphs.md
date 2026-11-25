@@ -1,60 +1,63 @@
 # Graphs
 
-> **2026 figures are certified (Nov 17, 2026).** The Florida Elections Canvassing Commission certified the Nov 3, 2026 general election on Nov 17, 2026. This label follows Morissa Benson's decision, based on the Florida Division of Elections' Election Watch site labeling the county returns "Official Election Results" and news reports of the Nov 17 certification. 2022 figures are DOS official results.
->
-> **Race: Governor.** 2022: Charlie Crist (D) vs. Ron DeSantis (R); 2026: David Jolly (D) vs. Byron Donalds (R). Votes are votes for the Democratic governor ticket, not a count of registered Democrats who voted. Registration is the DOS book-closing count of active registered voters by party (Oct 11, 2022; Oct 5, 2026). Ballots cast are the DOS county voter-turnout figures. These pages measure a pattern; they make no claim about intent, fraud or cause.
+> **\*2026 figures are UNOFFICIAL.** They are the Florida Division of Elections (DOS) Florida Election Watch county returns for the Nov 3, 2026 general election. 2022 figures are DOS official results. Governor race only. Denominator: ballots cast (DOS county turnout) in both years. Registration: DOS book-closing active registered voters by party (Oct 11, 2022; Oct 5, 2026). Population (sort order only): U.S. Census Bureau Vintage 2025. These pages measure a pattern; they make no claim about intent, fraud or cause.
 
-## 1. Locked surplus form, 2022: S vs D with the fitted line
+All charts use the ballots-cast denominator in both years and list counties largest to smallest population unless the title says otherwise. Images are stored in the [Florida-Election-Analysis repo](https://github.com/mbenson8989/Florida-Election-Analysis) under `charts/`. Social-media graphics are kept separately in `graphics/social/` and shown in the [social-media graphics section of Resources](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Resources#social-media-graphics).
 
-![Surplus form 2022](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Surplus_S_vs_D_2022.png)
+## 1. County slope chart
 
-*S = -12.80 × (D/100) + 2.31 (R² = 0.017, n = 67). Labels show each county's residual.*
+![County slope chart, G 2022 to G 2026](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Slope_G2022_to_G2026_County_Slope_Chart.png)
 
-## 2. Locked surplus form, 2026: S vs D with the fitted line
+*Each gray line is one county, from its 2022 surplus G to its 2026\* surplus G. G rose in 67 counties and fell in 0. Orange: the five ceiling counties, the largest upward shifts (Liberty +25.81\*, Hendry +25.39\*, Calhoun +21.42\*, Hardee +21.12\*, DeSoto +18.70\*). Blue: the 6 floor counties (most Republican baseline). Each highlighted line is labeled with its ΔG.*
 
-![Surplus form 2026](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Surplus_S_vs_D_2026.png)
+## 2. Forward surplus fit: S against D
 
-*S = 24.64 × (D/100) + 4.87 (R² = 0.092, n = 67).*
+![Forward surplus fit, S = m(D/100) + b, 2022 and 2026](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Forward_Surplus_Fit_S_vs_D.png)
 
-## 3. Surplus-form residuals by county
+*Florida-only least-squares lines. 2022: S = −12.80·(D/100) + 2.31, R² 0.017, residual SD 9.61. 2026\*: S = 24.64·(D/100) + 4.87, R² 0.092, residual SD 7.24. Shaded band: ±1 residual SD. Both fits are weak.*
 
-![Surplus residuals 2022](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Surplus_Residuals_2022.png)
+## 3. ΔG by population
 
-*2022: mean absolute residual 8.18 points; largest Liberty (−28.32).*
+![Delta-G for all 67 counties in population order, floor and ceiling marked](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_DeltaG_Bars_by_Population.png)
 
-![Surplus residuals 2026](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Surplus_Residuals_2026.png)
+*All 67 counties in population order. Ceiling: Liberty is the highest ΔG\*. Dotted lines: floor constant +13.46 and metro ceiling constant +12.46.*
 
-*2026: mean absolute residual 6.08 points; largest Gadsden (−17.54).*
+![Delta-G by county with names, trend against log population](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_DeltaG_by_Population_Scatter_Names.png)
 
-## 4. ΔG vs registration-share drop (descriptive)
+*ΔG\* by county with the trend against log population (−2.25 points per tenfold population). Red: Liberty, the ceiling. Orange: the five lowest ΔG (Sumter, Charlotte, Citrus, Sarasota, Nassau).*
 
-![ΔG vs drop](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_DeltaG_vs_Registration_Drop_Fit.png)
+## 4. Stacked share bars with registration loss
 
-*Descriptive trend line, not the locked formula: ΔG ≈ 8.48 + 0.820 × drop (R² = 0.515). Orange: ceiling (5 highest ΔG); green: floor (5 lowest ΔG).*
+![Democratic vote share with gain stacked, registered-Democrat loss below, by population](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Stacked_Share_Reg_Loss_by_Population.png)
 
-## 5. ΔG by county
+*Blue: 2022 Democratic share of ballots cast. Amber stacked on top: the 2022 to 2026\* gain. Navy below zero (right axis, head count): the drop in registered Democrats. Democratic share rose in 67 counties; registered Democrats fell in 67.*
 
-![ΔG by county](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_DeltaG_by_County.png)
+![The same bars sorted by 2022 Democratic share](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Stacked_Share_Reg_Loss_by_2022_Dem_Share.png)
 
-*All 67 counties, lowest to highest. Floor Sumter +6.10; ceiling Liberty +25.81. Red dashed: county median +12.19; black dotted: statewide pooled +12.48.*
+*The same bars sorted by 2022 Democratic share, highest to lowest. Floor: Holmes (lowest 2022 share). Ceiling: Liberty (highest ΔG).*
 
-## 6. County slope chart, G 2022 → G 2026
+## 5. Expected-loss residual bars
 
-![Slope chart](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Slope_G2022_to_G2026.png)
+![Residual after the expected loss, by population](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Expected_Loss_Residual_Bars_by_Population.png)
 
-*Each line is one county. G (the surplus S) rose in 67 of 67 counties.*
+*Residual = ΔG − expected loss (the drop in Democratic registration share) for all 67 counties, largest to smallest population. Median +7.01\*. See the [expected-loss layer](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Reverse-Math#expected-loss-residual-and-backward-solved-offset-votes-neiasd-method).*
 
-## 7. Residual after the registration-loss step
+## 6. Mail, early and Election Day shares (Florida addition)
 
-![Residual bars](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Residual_Bars_by_Ballots.png)
+![Mail, early and Election Day shares by population](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Absentee_Mail_Early_ElectionDay_Shares_by_Population.png)
 
-*Residual = ΔG − registration-share drop (= change in Democratic share of ballots) for all 67 loss counties, by 2026 ballots cast.*
+*Share of ballots cast by voting method, 2022 and 2026\*. Mail and early counts are DOS county reports; Election Day is derived. Kansas has no equivalent chart because Kansas does not publish 2026 county absentee data.*
 
-## 8. Texas-style over-ballot check
+## Earlier Florida charts (kept)
 
-![Over-ballot check](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Over_Ballot_Check.png)
+These charts were on this page before the Kansas-format rebuild. They use the same verified numbers. In the two ΔG charts below, the green "floor" marking means the five lowest ΔG, which this wiki now calls the **bottom-5** (see [Floor and Ceiling](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Floor-and-Ceiling#terminology)).
 
-*(Democratic + Republican governor votes) ÷ ballots cast, every county, 2022 and 2026. No county reaches 100% (2022: 0, 2026: 0).*
+- [Surplus form 2022, S vs D with the fitted line](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Surplus_S_vs_D_2022.png) and [2026](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Surplus_S_vs_D_2026.png)
+- [Surplus-form residuals by county, 2022](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Surplus_Residuals_2022.png) and [2026](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Surplus_Residuals_2026.png)
+- [ΔG vs registration-share drop (descriptive trend: ΔG ≈ 8.48 + 0.820 × drop, R² 0.515)](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_DeltaG_vs_Registration_Drop_Fit.png)
+- [ΔG by county, lowest to highest](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_DeltaG_by_County.png)
+- [Residual bars by 2026 ballots cast](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Residual_Bars_by_Ballots.png)
+- [Texas-style over-ballot check](https://raw.githubusercontent.com/mbenson8989/Florida-Election-Analysis/main/charts/FL_Over_Ballot_Check.png)
 
 ---
-**Related:** [Home](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Home) · [README](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/README) · [Floor and Ceiling](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Floor-and-Ceiling) · [Reverse Math](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Reverse-Math) · [Florida County PDF Information](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Florida-County-PDF-Information) · [Locked Florida Formula](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Locked-Florida-Formula) · [Cedar County Audit (Nebraska)](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)
+**Related:** [Home](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Home) · [Bottom-Up Reverse Math](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Reverse-Math) · [Locked Florida Formula](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Locked-Florida-Formula) · [Floor and Ceiling Counties](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Floor-and-Ceiling) · [Resources](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Resources) · [Cedar County Audit (Nebraska)](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)

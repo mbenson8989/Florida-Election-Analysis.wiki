@@ -1,8 +1,6 @@
 # Florida County PDF Information
 
-> **2026 figures are certified (Nov 17, 2026).** The Florida Elections Canvassing Commission certified the Nov 3, 2026 general election on Nov 17, 2026. This label follows Morissa Benson's decision, based on the Florida Division of Elections' Election Watch site labeling the county returns "Official Election Results" and news reports of the Nov 17 certification. 2022 figures are DOS official results.
->
-> **Race: Governor.** 2022: Charlie Crist (D) vs. Ron DeSantis (R); 2026: David Jolly (D) vs. Byron Donalds (R). Votes are votes for the Democratic governor ticket, not a count of registered Democrats who voted. Registration is the DOS book-closing count of active registered voters by party (Oct 11, 2022; Oct 5, 2026). Ballots cast are the DOS county voter-turnout figures. These pages measure a pattern; they make no claim about intent, fraud or cause.
+> **\*2026 figures are UNOFFICIAL.** They are the Florida Division of Elections (DOS) Florida Election Watch county returns for the Nov 3, 2026 general election. 2022 figures are DOS official results. Governor race only. Denominator: ballots cast (DOS county turnout) in both years. Registration: DOS book-closing active registered voters by party (Oct 11, 2022; Oct 5, 2026). Population (sort order only): U.S. Census Bureau Vintage 2025. These pages measure a pattern; they make no claim about intent, fraud or cause.
 
 This 4-page PDF covers all 67 Florida counties, 2022 vs 2026, governor race. Same layout as the other state wikis: two tables, statewide totals row at the bottom of each. A CSV with every value at full precision accompanies it.
 
@@ -37,6 +35,8 @@ Counties are sorted by **2026 Democratic share of registration** (Democratic act
 
 Percents and point changes are rounded half-up to two decimals from exact values.
 
+**Population.** Unlike the Kansas PDF, the Florida PDF has no population column, and it is sorted by 2026 Democratic registration share. Population (Census July 1, 2025) and the largest-to-smallest order are on [Bottom-Up Reverse Math](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Reverse-Math#all-67-counties) and in the CSVs.
+
 ## Statewide totals row
 
 | Dem Reg Share 2022 → 2026 | Dem Reg 2022 → 2026 | Reg Change | Dem Gov Votes 2022 → 2026 | Vote Change | Ballots 2022 → 2026 | Ballot Change |
@@ -49,7 +49,7 @@ Every number in the PDF was re-checked against the Pass 2 values (re-parsed from
 
 ## Sources
 
-DOS results.elections.myflorida.com (2022 official), DOS Florida Election Watch and its download files (2026, certified Nov 17, 2026), DOS book-closing registration reports for each general election. Full list: [MANIFEST.md](https://github.com/mbenson8989/Florida-Election-Analysis/blob/main/MANIFEST.md).
+DOS results.elections.myflorida.com (2022 official), DOS Florida Election Watch and its download files (2026*, unofficial), DOS book-closing registration reports for each general election. Full list: [MANIFEST.md](https://github.com/mbenson8989/Florida-Election-Analysis/blob/main/MANIFEST.md).
 
 ---
-**Related:** [Home](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Home) · [README](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/README) · [Floor and Ceiling](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Floor-and-Ceiling) · [Reverse Math](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Reverse-Math) · [Graphs](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Graphs) · [Locked Florida Formula](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Locked-Florida-Formula) · [Cedar County Audit (Nebraska)](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)
+**Related:** [Home](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Home) · [Bottom-Up Reverse Math](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Reverse-Math) · [Locked Florida Formula](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Locked-Florida-Formula) · [Floor and Ceiling Counties](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Floor-and-Ceiling) · [Graphs](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Graphs) · [Resources](https://github.com/mbenson8989/Florida-Election-Analysis/wiki/Resources) · [Cedar County Audit (Nebraska)](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)
